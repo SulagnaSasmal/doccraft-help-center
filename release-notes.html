@@ -36,164 +36,108 @@
     <span>Release Notes</span>
   </div>
 
-  <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--text);letter-spacing:-0.025em;margin:0.5rem 0 2rem;">Release Notes</h1>
+  <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--text);letter-spacing:-0.025em;margin:0.5rem 0 0.5rem;">Release Notes</h1>
+  <p style="color:var(--text-3);font-size:0.875rem;margin-bottom:2rem;">Last updated: 29 December 2026</p>
 
-  <!-- v2.0.0 -->
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">The main changes to DocCraft, newest first.</p>
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v2.0.0</div>
-      <div class="release-date">Mar 17, 2026</div>
+      <div class="release-version" style="font-size:1rem;">29 December 2026</div>
       <div style="margin-top:0.5rem;"><span class="badge badge-indigo">Latest</span></div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-new">✨ New Features</div>
+      <div class="release-section-title release-section-new">New</div>
       <ul>
-        <li><strong>Real-time Streaming Generation</strong> — Document generation now streams token-by-token. Watch your draft appear live in the editor as the AI writes it. Includes a cancel button to stop early and keep the partial draft.</li>
-        <li><strong>Version Diffing (Side-by-Side Comparison)</strong> — Compare your current draft against any saved version or the original baseline. Uses a full side-by-side diff view with line-level change highlighting (added, removed, and changed lines).</li>
-        <li><strong>Custom Compliance Rules</strong> — Create your own governance rules beyond the built-in MSTP checks. Define rule name, instruction, severity (error/warning/suggestion), trigger terms, and replacement text. Rules are saved locally and applied during compliance analysis.</li>
-        <li><strong>CI/CD Webhook Automation</strong> — Trigger automatic documentation generation when code is pushed. Send a POST request from GitHub Actions, GitLab CI, or any CI pipeline to <code>/api/webhooks/ci</code> with your repo URL and changed files. DocCraft fetches the repo context and generates docs automatically.</li>
-        <li><strong>AI-Powered Gap Analysis</strong> — Before generation, DocCraft analyzes your source material and identifies 5–12 specific gaps, ambiguities, and assumptions. Answer the questions to produce more accurate documentation.</li>
-        <li><strong>Smart Format Recommendation</strong> — DocCraft auto-detects the best document type for your input and suggests it with a confidence score. Accept the suggestion with one click.</li>
-        <li><strong>In-App Help Center Link</strong> — A help icon in the header provides quick access to this help center from anywhere in the app.</li>
-        <li><strong>GitHub Publishing</strong> — Publish generated documents directly to a GitHub repository as a commit or pull request.</li>
-        <li><strong>Team Workspaces</strong> — Collaborate with team members on shared documentation projects via Supabase-backed team workspaces.</li>
-        <li><strong>Cloud Save</strong> — Save documents to the cloud with your Supabase account. Access them from any device.</li>
-        <li><strong>Diagram Generation</strong> — Auto-generate Mermaid diagrams from your documentation content.</li>
-        <li><strong>Infographic Generation</strong> — Create visual infographics from document content using AI.</li>
-        <li><strong>Document Snapshots</strong> — Save point-in-time snapshots of your draft during editing. Restore any snapshot from the history panel.</li>
+        <li>DocCraft tells you when a Word file has tracked changes, and lists the deleted text separately.</li>
       </ul>
-      <div class="release-section-title release-section-improved">⬆️ Improvements</div>
+      <div class="release-section-title release-section-fixed">Fixed</div>
       <ul>
-        <li>All AI routes migrated to Edge Runtime for faster response times (25s limit vs 10s on serverless).</li>
-        <li>Switched heavy routes to gpt-4o-mini for lower latency and cost without quality loss.</li>
-        <li>Safe response parsing prevents crashes from empty or malformed API responses.</li>
-        <li>Timeout handling with AbortController shows clear error messages instead of hanging.</li>
-        <li>Auth is fully optional — core features (analyze, generate, export) work without sign-in. Sign-in unlocks cloud save, teams, and GitHub publishing.</li>
-        <li>Context documents and terminology glossary can be uploaded alongside source material for more accurate generation.</li>
-        <li>DOCX export support added alongside Markdown and HTML.</li>
+        <li>The upload box in the left panel reads Word, PDF and image files properly.</li>
+        <li>Messages that said files never leave your computer were wrong. They now say that files go to DocCraft's server.</li>
+        <li>A security problem with Word uploads.</li>
       </ul>
-      <div class="release-section-title release-section-fixed">🐛 Bug Fixes</div>
+      <div class="release-section-title release-section-improved">Changed</div>
       <ul>
-        <li>Fixed: "Unexpected end of JSON input" crash on empty API responses.</li>
-        <li>Fixed: Broken icon import (CloudCheck → CloudUpload) in DocumentEditor.</li>
-        <li>Fixed: TypeScript build error from possibly undefined response data in infographic route.</li>
-        <li>Fixed: Supabase initialization interfered with static generation during build.</li>
+        <li>Removed the light and dark button. DocCraft always uses the dark design.</li>
       </ul>
     </div>
   </div>
 
-  <!-- v1.4.0 -->
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v1.4.0</div>
-      <div class="release-date">Feb 10, 2025</div>
+      <div class="release-version" style="font-size:1rem;">28 December 2026</div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-new">✨ New Features</div>
+      <div class="release-section-title release-section-improved">Changed</div>
       <ul>
-        <li><strong>Confluence Direct Export</strong> — Publish generated documents directly to any Confluence space using your API token. Supports Space selection, parent page selection, and update-in-place for existing pages.</li>
-        <li><strong>Per-Section Regeneration</strong> — Regenerate any individual section with custom instructions without affecting the rest of the document. Includes a free-text instruction field per section.</li>
-        <li><strong>Release Notes document type</strong> — New generation mode: input a git log, feature list, or changelog draft and DocCraft generates formatted, user-readable release notes.</li>
-        <li><strong>Code language selection</strong> — Choose which languages to include in API reference code examples. Node.js, Python, cURL, Go, Ruby, PHP, and Java supported.</li>
-      </ul>
-      <div class="release-section-title release-section-improved">⬆️ Improvements</div>
-      <ul>
-        <li>OpenAPI 3.0.3 support improved — <code>oneOf</code>, <code>anyOf</code>, and <code>allOf</code> schemas now generate more accurate parameter descriptions.</li>
-        <li>Generation speed improved by ~30% for specs under 100 endpoints.</li>
-        <li>Document editor: added full-screen mode toggle and section outline panel.</li>
-      </ul>
-      <div class="release-section-title release-section-fixed">🐛 Bug Fixes</div>
-      <ul>
-        <li>Fixed: Markdown export included raw HTML tags for some section types.</li>
-        <li>Fixed: GitHub URL ingestion failed silently for repos with no README at root.</li>
-        <li>Fixed: Generating a second document reset the editor scroll position on the first.</li>
+        <li>Sign-in, cloud save and team workspaces are switched off until a new database is connected.</li>
       </ul>
     </div>
   </div>
 
-  <!-- v1.3.2 -->
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v1.3.2</div>
-      <div class="release-date">Jan 22, 2025</div>
+      <div class="release-version" style="font-size:1rem;">20 December 2026</div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-fixed">🐛 Bug Fixes</div>
+      <div class="release-section-title release-section-improved">Improved</div>
       <ul>
-        <li>Fixed: Postman collection upload failed for collections exported from Postman v11+.</li>
-        <li>Fixed: PDF export cut off code blocks that extended beyond one page.</li>
-        <li>Fixed: Account creation email verification link expired after 10 minutes instead of the intended 24 hours.</li>
-        <li>Fixed: Custom instructions exceeding 500 characters caused a silent generation failure. Limit is now enforced with a visible character counter and clear error message.</li>
-      </ul>
-      <div class="release-section-title release-section-improved">⬆️ Improvements</div>
-      <ul>
-        <li>Improved error messages for all upload validation failures — now shows the specific file format issue rather than a generic error.</li>
-        <li>Dashboard load time reduced from ~2.1s to ~0.6s by switching from round-trip API calls to edge-cached document manifests.</li>
+        <li>Usage limits, stronger checks on requests and security updates.</li>
       </ul>
     </div>
   </div>
 
-  <!-- v1.3.0 -->
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v1.3.0</div>
-      <div class="release-date">Dec 15, 2024</div>
+      <div class="release-version" style="font-size:1rem;">27–30 March 2026</div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-new">✨ New Features</div>
+      <div class="release-section-title release-section-new">New</div>
       <ul>
-        <li><strong>Admin Guide document type</strong> — New template covering installation, configuration, environment variables, security, and maintenance procedures.</li>
-        <li><strong>Custom instructions field</strong> — Specify audience, tone, and special requirements before generation using the new Advanced Settings panel.</li>
-        <li><strong>Postman collection support</strong> — Upload Postman v2.1 collection JSON files as source input for API reference generation.</li>
+        <li>New design with a left tool panel, quick search and Brand Kit.</li>
+        <li>Tools to split and merge PDFs and to read text in images.</li>
+        <li>Google Developer Style Guide checks and a readability score.</li>
+        <li>Mind maps, timelines and pie charts.</li>
+        <li>AI help chat, feedback button and a narrated demo.</li>
       </ul>
-      <div class="release-section-title release-section-improved">⬆️ Improvements</div>
+      <div class="release-section-title release-section-fixed">Fixed</div>
       <ul>
-        <li>Authentication guide section in API Reference now auto-detects auth type from OpenAPI <code>securitySchemes</code> (Bearer, API Key, OAuth2) and generates the appropriate section content.</li>
-        <li>Added progress indicator during generation showing estimated time remaining.</li>
-        <li>Template library expanded from 3 to 8 templates.</li>
+        <li>Problems reading PDFs and images.</li>
       </ul>
     </div>
   </div>
 
-  <!-- v1.2.0 -->
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v1.2.0</div>
-      <div class="release-date">Nov 8, 2024</div>
+      <div class="release-version" style="font-size:1rem;">11–17 March 2026</div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-new">✨ New Features</div>
+      <div class="release-section-title release-section-new">New</div>
       <ul>
-        <li><strong>PDF export</strong> — Export any generated document as a print-quality PDF with embedded fonts and styling.</li>
-        <li><strong>GitHub repository URL ingestion</strong> — Paste any public GitHub repo URL as source input. DocCraft fetches README, source comments, and file structure.</li>
-        <li><strong>Document versioning</strong> — Each generation creates a version entry. You can view and restore previous versions from the document history panel.</li>
-      </ul>
-      <div class="release-section-title release-section-improved">⬆️ Improvements</div>
-      <ul>
-        <li>User Guide generation significantly improved for SaaS product descriptions — now produces more structured onboarding content rather than generic prose.</li>
+        <li>The draft appears live while the AI writes it.</li>
+        <li>Version comparison, snapshots and custom rules.</li>
+        <li>Publishing to GitHub, Confluence and Notion.</li>
+        <li>A webhook for build systems.</li>
+        <li>Sign-in, cloud save and team workspaces. These are now switched off.</li>
       </ul>
     </div>
   </div>
 
-  <!-- v1.0.0 -->
   <div class="release-item">
     <div class="release-meta">
-      <div class="release-version">v1.0.0</div>
-      <div class="release-date">Oct 1, 2024</div>
-      <div style="margin-top:0.5rem;"><span class="badge badge-gray">Initial Release</span></div>
+      <div class="release-version" style="font-size:1rem;">26–28 February 2026</div>
     </div>
     <div class="release-body">
-      <div class="release-section-title release-section-new">🚀 Initial Release</div>
+      <div class="release-section-title release-section-new">New</div>
       <ul>
-        <li>AI-powered documentation generation from OpenAPI specs and plain text.</li>
-        <li>Three document types: API Reference, README, User Guide.</li>
-        <li>Built-in Markdown editor with live preview.</li>
-        <li>Export to Markdown and HTML.</li>
-        <li>Free tier: 10 generations per month.</li>
-        <li>Google and email account sign-in.</li>
+        <li>First version, with gap analysis, five document types and an editor.</li>
+        <li>Microsoft Style Guide checks with one-click fixes.</li>
+        <li>Context documents, glossaries and public GitHub links.</li>
+        <li>Diagrams, document history, and HTML, Markdown, PDF and Word export.</li>
       </ul>
     </div>
   </div>
+
 
 </div>
 
@@ -217,7 +161,7 @@
       </ul>
     </div>
   </div>
-  <div class="footer-bottom"><span class="footer-copyright">© 2025 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
+  <div class="footer-bottom"><span class="footer-copyright">© 2026 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
 </footer>
 
 <script src="assets/js/search.js"></script>

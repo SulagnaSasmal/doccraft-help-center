@@ -1,6 +1,6 @@
 # DocCraft AI Help Center
 
-A 7-page knowledge base and support hub for DocCraft AI — covering getting started, all core features, workflow guides, UI reference, troubleshooting, FAQ, and release notes.
+An 8-page knowledge base and support hub for DocCraft AI — covering getting started, all core features, workflow guides, UI reference, troubleshooting, FAQ, and release notes.
 
 ## Live Demo
 
@@ -10,14 +10,14 @@ Hosted on GitHub Pages: `sulagnasasmal.github.io/doccraft-help-center/`
 
 | Page | Content |
 |------|---------|
-| `index.html` | Help center home — search, featured articles, quick links |
-| `getting-started.html` | Account setup, first document, key concepts |
-| `feature-generate.html` | AI generation — inputs, templates, prompts, context layer |
-| `workflows.html` | End-to-end documentation workflows and best practices |
-| `ui-reference.html` | Complete UI reference — all panels, buttons, and settings |
+| `index.html` | Help center home — article filter, featured articles, quick links |
+| `getting-started.html` | First document in five steps |
+| `feature-generate.html` | Inputs, limits, document types, checks and publishing |
+| `workflows.html` | Step-by-step guides for common tasks |
+| `ui-reference.html` | Panels, buttons and tools |
 | `faq.html` | Frequently asked questions |
-| `troubleshooting.html` | Common errors, fixes, and support escalation paths |
-| `release-notes.html` | Version history and new feature announcements |
+| `troubleshooting.html` | Common errors and fixes |
+| `release-notes.html` | Main changes by date, taken from the DocCraft commit history |
 
 ## Tech Stack
 
@@ -48,7 +48,7 @@ All pages support dark and light themes via a toggle button (◐ / ☀) in the n
 
 ## Relationship to DocCraft AI
 
-This help center is the support documentation for the [DocCraft AI](https://github.com/SulagnaSasmal/Doccraft) tool (Phase 1 & 2 complete). It will be updated as DocCraft AI Phase 3 features ship (user accounts, GitHub write-back, Confluence/Notion publishing, team collaboration).
+This help center is the support documentation for [DocCraft AI](https://github.com/SulagnaSasmal/Doccraft). Its content was checked against the live app and its code on 29 December 2026. Sign-in, cloud save and team workspaces are switched off in the app, so they are not documented.
 
 ## Future Enhancements
 
@@ -56,7 +56,6 @@ This help center is the support documentation for the [DocCraft AI](https://gith
 - Contextual help links from within DocCraft AI itself
 - Video walkthrough embeds for complex workflows
 - Release notes RSS feed
-- Help center articles for Phase 3 features (Supabase, write-back, team collab)
 
 ## Usage
 

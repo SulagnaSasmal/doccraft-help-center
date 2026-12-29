@@ -37,109 +37,69 @@
   </div>
 
   <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--text);letter-spacing:-0.025em;margin:0.5rem 0 0.5rem;">Quickstart: Generate Your First Document</h1>
-  <p style="color:var(--text-3);font-size:0.875rem;margin-bottom:2.5rem;">Last updated: March 2026 · 5 minute read</p>
+  <p style="color:var(--text-3);font-size:0.875rem;margin-bottom:2rem;">Last updated: 29 December 2026</p>
 
-  <div class="callout callout-tip">
-    <div class="callout-title">No Account Required</div>
-    <p>DocCraft's core features — analyze, generate, and export — work without signing in. Create a free account to unlock cloud save, team workspaces, and GitHub publishing.</p>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">Turn rough notes into a structured document: add your material, answer the AI's questions, then edit and export the draft. You don't need an account.</p>
+  <div class="callout callout-warning">
+    <div class="callout-title">Before you add anything</div>
+    <p>Text you add goes to DocCraft's server and to AI services from OpenAI and Groq. This happens soon after you add it, before you click anything. Don't add confidential material.</p>
   </div>
-
-  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin:1.5rem 0;">This guide walks you through a complete generation cycle: upload source material, review AI-identified gaps, generate a document with live streaming, then edit and export. You'll have a professionally formatted document in under 3 minutes.</p>
-
   <div class="step-list">
-
-    <!-- Step 1 -->
     <div class="step-item">
       <div class="step-badge">1</div>
       <div class="step-body">
-        <div class="step-title">Upload Your Source Material</div>
-        <p>Navigate to <a href="https://doccraft-ten.vercel.app/" style="color:var(--indigo);">doccraft-ten.vercel.app</a>. The Upload &amp; Configure stage opens immediately.</p>
-        <p>DocCraft accepts multiple input types:</p>
+        <div class="step-title">Add your source material</div>
+        <p>Open <a href="https://doccraft-ten.vercel.app/" style="color:var(--indigo);">DocCraft</a>. Drop files in the middle of the page, or use <strong>Source Material</strong> in the left panel:</p>
         <ul>
-          <li><strong>File upload</strong> — Drag and drop or browse for <code>.txt</code>, <code>.md</code>, <code>.json</code>, <code>.yaml</code>, or code files.</li>
-          <li><strong>Paste text</strong> — Paste any raw content, API specs, product descriptions, or code directly.</li>
-          <li><strong>Multiple files</strong> — Upload several files at once; DocCraft combines them as source context.</li>
+          <li><strong>Upload</strong> takes <code>.txt</code>, <code>.md</code>, <code>.csv</code>, <code>.json</code>, <code>.pdf</code>, <code>.docx</code> and image files.</li>
+          <li><strong>Paste</strong> takes any text.</li>
+          <li><strong>Local</strong> opens a folder of Markdown files from your computer. It needs Chrome or Edge.</li>
         </ul>
-        <div class="callout callout-note">
-          <div class="callout-title">Tip — Better Input, Better Output</div>
-          <p>The richer your source material, the more accurate the generated document. Include code comments, API descriptions, or product context for best results.</p>
-        </div>
+        <p>You can add several files. DocCraft combines them.</p>
       </div>
     </div>
-
-    <!-- Step 2 -->
     <div class="step-item">
       <div class="step-badge">2</div>
       <div class="step-body">
-        <div class="step-title">Configure Document Settings</div>
-        <p>In the right sidebar, choose your document settings:</p>
-        <ul>
-          <li><strong>Document type</strong> — User Guide, Quick Start, API Reference, Troubleshooting Guide, or Release Notes. DocCraft may suggest the best type based on your content.</li>
-          <li><strong>Audience</strong> — Non-technical, Technical, or Mixed.</li>
-          <li><strong>Tone</strong> — Formal, Conversational, or Instructional.</li>
-          <li><strong>Custom instructions</strong> — Any special requirements for the generation.</li>
-        </ul>
-        <p>Optionally, add <strong>context documents</strong> (existing style guides, terminology glossaries) in the Context panel to improve accuracy.</p>
+        <div class="step-title">Choose the output</div>
+        <p>In the left panel, under <strong>Output Configuration</strong>, choose the document type, audience and tone. Add custom instructions if you need them.</p>
+        <p>DocCraft may suggest a document type based on your material.</p>
       </div>
     </div>
-
-    <!-- Step 3 -->
     <div class="step-item">
       <div class="step-badge">3</div>
       <div class="step-body">
-        <div class="step-title">Analyze &amp; Review Gaps</div>
-        <p>Click <strong>Analyze &amp; Identify Gaps</strong>. DocCraft's AI reviews your source material and presents 5–12 targeted questions about missing information, ambiguities, and assumptions.</p>
-        <p>For each gap question, you can:</p>
+        <div class="step-title">Answer the questions</div>
+        <p>Click <strong>Analyze &amp; Identify Gaps</strong>. The AI lists what's missing or unclear in your material.</p>
         <ul>
-          <li><strong>Answer</strong> — Type your response to give the AI more context.</li>
-          <li><strong>Skip</strong> — The AI will use its best judgment for that gap.</li>
+          <li>Answer the questions you can. Critical questions can't be skipped one by one.</li>
+          <li>Skip optional ones if you don't know the answer.</li>
+          <li>To skip everything, click <strong>Skip all &amp; generate with AI assumptions</strong>.</li>
         </ul>
-        <p>After reviewing gaps, click <strong>Generate Documentation</strong>.</p>
+        <p>Then click <strong>Generate Documentation</strong>.</p>
       </div>
     </div>
-
-    <!-- Step 4 -->
     <div class="step-item">
       <div class="step-badge">4</div>
       <div class="step-body">
-        <div class="step-title">Watch Live Streaming Generation</div>
-        <p>DocCraft generates your document using real-time streaming. You'll see tokens appear live in a "Live Draft" preview as the AI writes. A cancel button lets you stop early and keep whatever has been generated so far.</p>
-        <p>Once complete, the editor opens automatically with your full document.</p>
+        <div class="step-title">Watch the draft appear</div>
+        <p>The text appears as the AI writes it. If you click <strong>Cancel</strong>, DocCraft keeps what it has written so far.</p>
       </div>
     </div>
-
-    <!-- Step 5 -->
     <div class="step-item">
       <div class="step-badge">5</div>
       <div class="step-body">
-        <div class="step-title">Edit, Refine &amp; Export</div>
-        <p>The Document Editor provides a split view (edit + preview) with powerful tools:</p>
-        <ul>
-          <li><strong>AI Refine</strong> — Select any text and apply actions: Simplify, Expand, Add Example, Troubleshoot, Make Concise.</li>
-          <li><strong>MSTP Compliance Check</strong> — Run a compliance scan against Microsoft Style Guide rules.</li>
-          <li><strong>Custom Compliance Rules</strong> — Apply your own governance rules on top of MSTP checks.</li>
-          <li><strong>Version Diff</strong> — Compare your current draft with the original or any saved snapshot side-by-side.</li>
-          <li><strong>Diagrams</strong> — Auto-generate Mermaid diagrams from your content.</li>
-          <li><strong>Infographics</strong> — Create visual infographics from your document.</li>
-          <li><strong>Export</strong> — Download as Markdown, HTML, or DOCX. Or publish to GitHub directly.</li>
-        </ul>
+        <div class="step-title">Review, edit and export</div>
+        <p>The draft opens in the editor, and a style check runs by itself. Look for ⚠️ marks: the AI is asked to add them wherever it had to assume something.</p>
+        <p>Export as Markdown, HTML, PDF or Word, or publish to GitHub, Confluence or Notion.</p>
       </div>
     </div>
-
   </div>
-
-  <hr style="margin:2.5rem 0;border:none;border-top:1px solid var(--border);">
-
-  <div style="display:flex;gap:1rem;flex-wrap:wrap;">
-    <div style="flex:1;min-width:220px;">
-      <div style="font-size:0.78rem;color:var(--text-4);margin-bottom:0.4rem;">Next Article</div>
-      <a href="feature-generate.html" style="font-size:0.88rem;font-weight:600;color:var(--indigo);text-decoration:none;">Feature Guides: Streaming, Compliance, Version Diff &amp; More →</a>
-    </div>
-    <div style="flex:1;min-width:220px;text-align:right;">
-      <div style="font-size:0.78rem;color:var(--text-4);margin-bottom:0.4rem;">Need more help?</div>
-      <a href="troubleshooting.html" style="font-size:0.88rem;font-weight:600;color:var(--indigo);text-decoration:none;">→ Troubleshooting Guide</a>
-    </div>
+  <div class="callout callout-note">
+    <div class="callout-title">Always check the draft</div>
+    <p>The AI can get facts wrong. Have someone who knows the subject review the document before you publish it.</p>
   </div>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>Next:</strong> <a href="feature-generate.html" style="color:var(--indigo);">Generating documents</a> or <a href="workflows.html" style="color:var(--indigo);">Workflow guides</a></p>
 
 </div>
 
@@ -165,7 +125,7 @@
       </ul>
     </div>
   </div>
-  <div class="footer-bottom"><span class="footer-copyright">© 2025 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
+  <div class="footer-bottom"><span class="footer-copyright">© 2026 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
 </footer>
 
 <script src="assets/js/search.js"></script>

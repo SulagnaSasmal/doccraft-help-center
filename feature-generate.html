@@ -33,208 +33,121 @@
   <div class="breadcrumb">
     <a href="index.html">Help Center</a>
     <span class="breadcrumb-sep">›</span>
-    <span>Feature Guides</span>
-    <span class="breadcrumb-sep">›</span>
-    <span>Generate Documentation</span>
+    <span>Features</span>
   </div>
 
-  <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--text);letter-spacing:-0.025em;margin:0.5rem 0 0.5rem;">Generating Documentation with DocCraft AI</h1>
-  <p style="color:var(--text-3);margin-bottom:2rem;">Last updated: February 2025 · 7 minute read</p>
+  <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--text);letter-spacing:-0.025em;margin:0.5rem 0 0.5rem;">Generating Documents</h1>
+  <p style="color:var(--text-3);font-size:0.875rem;margin-bottom:2rem;">Last updated: 29 December 2026</p>
 
-  <p style="font-size:0.95rem;color:var(--text-2);line-height:1.85;margin-bottom:2rem;">DocCraft's core capability is transforming source material — API specs, code, or plain-text descriptions — into structured, professional-quality documentation. This guide covers all supported input types, document output types, and advanced generation settings.</p>
-
-  <h2 style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">Supported Input Types</h2>
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem;">
-    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;">
-      <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--indigo);margin-bottom:0.35rem;">BEST RESULTS</div>
-      <div style="font-weight:700;color:var(--text);margin-bottom:0.5rem;">OpenAPI / Swagger Specification</div>
-      <p style="font-size:0.82rem;color:var(--text-2);line-height:1.7;">Upload a <code>.yaml</code> or <code>.json</code> spec file. DocCraft fully parses endpoint definitions, request/response schemas, authentication methods, and inline descriptions. Supports OpenAPI 2.0 and 3.0.</p>
-    </div>
-    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;">
-      <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--indigo);margin-bottom:0.35rem;">GOOD RESULTS</div>
-      <div style="font-weight:700;color:var(--text);margin-bottom:0.5rem;">Postman Collection</div>
-      <p style="font-size:0.82rem;color:var(--text-2);line-height:1.7;">Export a Postman collection as <code>.json</code> and upload directly. DocCraft reads request structure, example responses saved in the collection, and any folder descriptions you've added in Postman.</p>
-    </div>
-    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;">
-      <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--amber);margin-bottom:0.35rem;">CONTEXT-DEPENDENT</div>
-      <div style="font-weight:700;color:var(--text);margin-bottom:0.5rem;">GitHub Repository URL</div>
-      <p style="font-size:0.82rem;color:var(--text-2);line-height:1.7;">Paste a public GitHub URL. DocCraft reads README, source comments, and directory structure. Quality depends heavily on comment coverage in the codebase.</p>
-    </div>
-    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;">
-      <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--amber);margin-bottom:0.35rem;">FLEXIBLE</div>
-      <div style="font-weight:700;color:var(--text);margin-bottom:0.5rem;">Plain Text / Markdown</div>
-      <p style="font-size:0.82rem;color:var(--text-2);line-height:1.7;">Paste product descriptions, feature briefs, or rough drafts. DocCraft restructures and expands the content. Ideal for generating first-draft user guides or knowledge base articles.</p>
-    </div>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">What you can add, what DocCraft can write, and how much text it reads.</p>
+  <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;margin-bottom:2rem;">
+    <div style="font-family:var(--font-mono);font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--indigo);margin-bottom:0.75rem;">On this page</div>
+    <ul style="padding-left:1.25rem;">
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#inputs" style="color:var(--indigo);text-decoration:none;">What you can add</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#limits" style="color:var(--indigo);text-decoration:none;">How much it reads</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#types" style="color:var(--indigo);text-decoration:none;">Document types</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#settings" style="color:var(--indigo);text-decoration:none;">Audience, tone and instructions</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#context" style="color:var(--indigo);text-decoration:none;">Context documents and glossary</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#gaps" style="color:var(--indigo);text-decoration:none;">Gap analysis</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#streaming" style="color:var(--indigo);text-decoration:none;">Live draft</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#ai-refine" style="color:var(--indigo);text-decoration:none;">AI editing</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#compliance" style="color:var(--indigo);text-decoration:none;">Style checks</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#compliance-rules" style="color:var(--indigo);text-decoration:none;">Custom rules</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#version-diff" style="color:var(--indigo);text-decoration:none;">Version comparison</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#visuals" style="color:var(--indigo);text-decoration:none;">Diagrams and infographics</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#github-publish" style="color:var(--indigo);text-decoration:none;">Publishing</a></li>
+      <li style="font-size:0.875rem;line-height:1.9;"><a href="#ci-webhooks" style="color:var(--indigo);text-decoration:none;">Automation</a></li>
+    </ul>
   </div>
-
-  <h2 style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">Document Output Types</h2>
-
-  <div style="display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem;">
-    <div style="display:flex;gap:1rem;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <span style="font-size:1.25rem;flex-shrink:0;">📘</span>
-      <div>
-        <div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">API Reference</div>
-        <p style="font-size:0.85rem;color:var(--text-2);line-height:1.7;">Complete endpoint reference with authentication guide, endpoint table, parameter descriptions, request/response schemas, and code examples. Best with OpenAPI or Postman input. Output follows industry-standard API doc structure (overview → auth → endpoints → error codes).</p>
-      </div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <span style="font-size:1.25rem;flex-shrink:0;">📗</span>
-      <div>
-        <div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">README</div>
-        <p style="font-size:0.85rem;color:var(--text-2);line-height:1.7;">GitHub-standard README with badges, introduction, installation steps, usage examples, API overview table, configuration reference, and contributing guide. Best with GitHub URL or code file input.</p>
-      </div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <span style="font-size:1.25rem;flex-shrink:0;">📙</span>
-      <div>
-        <div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">User Guide</div>
-        <p style="font-size:0.85rem;color:var(--text-2);line-height:1.7;">Step-by-step product documentation for end users. Includes getting started, feature walkthroughs, screenshots guidance (placeholder annotations), FAQs, and troubleshooting section. Best with plain text product descriptions.</p>
-      </div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <span style="font-size:1.25rem;flex-shrink:0;">📕</span>
-      <div>
-        <div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Admin Guide</div>
-        <p style="font-size:0.85rem;color:var(--text-2);line-height:1.7;">System administration documentation covering installation, system requirements, configuration options, environment variables, security hardening, backup/recovery procedures, and maintenance schedules.</p>
-      </div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <span style="font-size:1.25rem;flex-shrink:0;">📋</span>
-      <div>
-        <div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Release Notes</div>
-        <p style="font-size:0.85rem;color:var(--text-2);line-height:1.7;">Formatted release changelog with version entries organized by New Features, Improvements, and Bug Fixes. Input a list of changes or a git commit log and DocCraft reformats into clean, user-readable release notes.</p>
-      </div>
-    </div>
+  <h2 id="inputs" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">What you can add</h2>
+  <div style="overflow-x:auto;margin-bottom:2rem;">
+  <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+    <thead><tr style="border-bottom:2px solid var(--border);"><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Material</th><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">What happens</th></tr></thead>
+    <tbody>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Text, Markdown, CSV, JSON</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Read as it is. An OpenAPI or Postman file in JSON is treated as text, not checked as a specification.</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Word (<code>.docx</code>)</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">The text is read. If the file has tracked changes, added text is included and deleted text is listed separately. Images in the file are ignored.</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">PDF</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">The text is read. A scanned PDF has no text to read, so save its pages as images first.</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Images</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">The AI reads the text in PNG, JPG, GIF and WebP images.</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">YAML</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Not accepted as an upload. Paste the text instead, or add the file as a context document.</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">GitHub</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Add a public GitHub link under context documents. See <a href="#context" style="color:var(--indigo);">below</a>.</td></tr>
+    </tbody>
+  </table>
   </div>
-
-  <h2 style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">Advanced Generation Settings</h2>
-
-  <p style="font-size:0.9rem;color:var(--text-2);margin-bottom:1rem;">These settings appear in the <strong>Advanced Settings</strong> panel before you click Generate. Expanding it is recommended for production documentation.</p>
-
-  <div style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem;font-size:0.875rem;">
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Tone</div>
-      <div style="color:var(--text-2);">Technical, Approachable, or Concise. Technical uses industry terminology without explanation. Approachable adds context for less experienced readers. Concise minimizes prose and focuses on structured content.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Code Languages</div>
-      <div style="color:var(--text-2);">Select 1-3 languages for code examples in API References. Options: Node.js, Python, cURL, Go, Ruby, PHP, Java. The source language is always included.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Custom Instructions</div>
-      <div style="color:var(--text-2);">Free-text field for style, audience, or content instructions. Example: <em>"Target audience is fintech developers. Use imperative mood. Add rate limit warnings to every endpoint."</em></div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Section Include/Exclude</div>
-      <div style="color:var(--text-2);">Toggle which sections to include in the generated output. For example, exclude the "Contributing" section if generating external-facing API docs.</div>
-    </div>
+  <h2 id="limits" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">How much it reads</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">DocCraft uses only the first part of long material. Put the most important content first, or work on one topic at a time.</p>
+  <div style="overflow-x:auto;margin-bottom:2rem;">
+  <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+    <thead><tr style="border-bottom:2px solid var(--border);"><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Step</th><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">What the AI reads</th></tr></thead>
+    <tbody>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Gap analysis</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">First 8,000 characters of source material</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Writing the document</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">First 10,000 characters of source material</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Context documents</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">First 3,000 characters in total</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Style check</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">First 14,000 characters of the document</td></tr>
+    </tbody>
+  </table>
   </div>
-
-  <div class="callout callout-note">
-    <div class="callout-title">Best practice</div>
-    <p>For highest-quality output: combine well-structured source material + context documents (style guides, glossaries) + <strong>Custom Instructions</strong> specifying audience and tone. This combination consistently produces the best results.</p>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">Drafts also have a maximum length, so a very long document can stop before the end. If that happens, generate it in parts.</p>
+  <h2 id="types" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Document types</h2>
+  <div style="overflow-x:auto;margin-bottom:2rem;">
+  <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+    <thead><tr style="border-bottom:2px solid var(--border);"><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Type</th><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Usual sections</th></tr></thead>
+    <tbody>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">User Guide</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Overview, prerequisites, getting started, core features, troubleshooting</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Quick Start</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">What you'll build, before you begin, steps, verify it works</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">API Reference</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Authentication, endpoints, requests and responses, error codes, rate limits, examples</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Troubleshooting Guide</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Common issues, error messages, diagnostic steps, escalation</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Release Notes</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Highlights, new features, improvements, bug fixes, known issues</td></tr>
+    </tbody>
+  </table>
   </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── STREAMING ─── -->
-  <h2 id="streaming" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">🔴 Real-Time Streaming Generation</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">DocCraft generates documents using server-sent events (SSE) streaming so you can watch the draft materialise token-by-token in a <strong>Live Draft</strong> pane during generation.</p>
-  <div style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem;font-size:0.875rem;">
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Cancel Early</div>
-      <div style="color:var(--text-2);">Click <strong>Cancel</strong> during streaming to stop generation. The partial draft is preserved and opens in the editor, so you never lose what the AI has already written.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Timeout Handling</div>
-      <div style="color:var(--text-2);">If the server hits the 55-second timeout, the partial document is still saved. A clear error message tells you exactly what happened and lets you continue editing the partial draft.</div>
-    </div>
+  <h2 id="settings" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Audience, tone and instructions</h2>
+  <div style="overflow-x:auto;margin-bottom:2rem;">
+  <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+    <thead><tr style="border-bottom:2px solid var(--border);"><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Setting</th><th style="text-align:left;padding:0.6rem 0.75rem 0.6rem 0;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-3);">Choices</th></tr></thead>
+    <tbody>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Audience</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Non-Technical, Technical or Mixed</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Tone</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Conversational, Formal or Instructional</td></tr>
+      <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;font-weight:600;color:var(--text);">Custom Instructions</td><td style="padding:0.7rem 0.75rem 0.7rem 0;vertical-align:top;line-height:1.7;color:var(--text-2);">Up to 2,000 characters, for example "Focus on the mobile app"</td></tr>
+    </tbody>
+  </table>
   </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── VERSION DIFF ─── -->
-  <h2 id="version-diff" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">📊 Version Diffing (Side-by-Side Comparison)</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">Compare your current draft against the original baseline or any saved snapshot. The Version Diff panel displays a line-by-line comparison with color-coded change indicators.</p>
-  <div style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem;font-size:0.875rem;">
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">How to open</div>
-      <div style="color:var(--text-2);">In the Document Editor toolbar, click the <strong>Version Diff</strong> button (GitCompare icon). A side-by-side panel appears below the editor.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Compare against</div>
-      <div style="color:var(--text-2);">Use the dropdown to select any saved version — the initial generation baseline, or any snapshot you've saved using the <strong>Save Snapshot</strong> button. The changed-line count updates in real time.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Change types</div>
-      <div style="color:var(--text-2);"><strong style="color:var(--accent-green);">Added</strong> (green) · <strong style="color:var(--accent-red);">Removed</strong> (red) · <strong style="color:var(--amber);">Changed</strong> (amber) — only lines that differ are highlighted. Same lines are dimmed.</div>
-    </div>
+  <h2 id="context" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Context documents and glossary</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">Under <strong>Context Documents</strong> in the left panel, add a style guide, an earlier document or a glossary, so the new document matches them.</p>
+  <div class="step-body" style="margin-bottom:1.5rem;"><ul>
+          <li><strong>Upload</strong> takes <code>.txt</code>, <code>.md</code>, <code>.json</code>, <code>.yaml</code>, <code>.yml</code>, <code>.csv</code> and <code>.rst</code> files.</li>
+          <li><strong>Paste</strong> takes any text.</li>
+          <li><strong>GitHub URL</strong> takes a link to a public repository, file or folder. A repository link reads only the README. A folder link reads up to five text files.</li>
+        </ul></div>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">A JSON glossary is recognized automatically and used in the style check:</p>
+  <pre class="code-block" style="overflow-x:auto;white-space:pre;">{
+  "forbidden_terms": ["utilize"],
+  "preferred_terms": { "login": "sign in" },
+  "approved_terms": ["how-to guide"]
+}</pre>
+  <h2 id="gaps" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Gap analysis</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">The AI asks questions about missing information, unclear points and assumptions. Each one is marked <strong>Critical</strong> or <strong>Optional</strong>. For any you skip, the AI makes an assumption and is asked to mark it with ⚠️.</p>
+  <h2 id="streaming" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Live draft</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">The draft appears while the AI writes it. If you cancel, or it takes longer than 55 seconds, DocCraft opens what was written so far. If nothing was written, you return to the questions.</p>
+  <h2 id="ai-refine" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">AI editing</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">Select text in the editor, then choose <strong>Simplify</strong>, <strong>Expand</strong>, <strong>Add Example</strong>, <strong>Troubleshoot</strong> or <strong>Make Concise</strong>. The new text replaces your selection.</p>
+  <div class="callout callout-warning">
+    <div class="callout-title">Select text first</div>
+    <p>With nothing selected, the action rewrites the whole document. A long document may come back cut short, so save a snapshot first.</p>
   </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── CUSTOM COMPLIANCE ─── -->
-  <h2 id="compliance-rules" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">🛡️ Custom Compliance Rules</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">DocCraft ships with built-in MSTP (Microsoft Style Guide) compliance checks. With Custom Compliance Rules, you can layer your own governance policies on top.</p>
-  <div style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.5rem;font-size:0.875rem;">
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Create a rule</div>
-      <div style="color:var(--text-2);">Click <strong>Custom Rules</strong> (ShieldPlus icon) in the toolbar. Fill in: Rule name, Instruction (what the rule enforces), Severity (error / warning / suggestion), Trigger terms (comma-separated), and optional Replacement text.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Persistence</div>
-      <div style="color:var(--text-2);">Rules are saved in your browser's local storage so they persist across sessions. They're automatically included when you run a compliance check.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Example rules</div>
-      <div style="color:var(--text-2);"><em>"Forbidden term"</em> — flag any use of internal codenames. <em>"Required phrase"</em> — ensure every document includes a legal disclaimer. <em>"Tone enforcement"</em> — warn when passive voice exceeds a threshold.</div>
-    </div>
-  </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── CI/CD WEBHOOKS ─── -->
-  <h2 id="ci-webhooks" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">🔗 CI/CD Webhook Automation</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">Trigger automatic documentation generation when code is pushed to your repository. DocCraft exposes a webhook endpoint that integrates with GitHub Actions, GitLab CI, Jenkins, or any HTTP-capable CI pipeline.</p>
-  <div style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.5rem;font-size:0.875rem;">
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Endpoint</div>
-      <div style="color:var(--text-2);"><code>POST /api/webhooks/ci</code> — include your <code>DOCCRAFT_WEBHOOK_SECRET</code> in the <code>x-doccraft-secret</code> header or as a Bearer token.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Payload</div>
-      <div style="color:var(--text-2);">Send a JSON body with: <code>repositoryUrl</code> (required), <code>branch</code>, <code>changedFiles</code> (array), <code>docType</code>, <code>audience</code>, <code>tone</code>, and optional <code>customRules</code>. Native GitHub push payloads are also accepted.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">Response</div>
-      <div style="color:var(--text-2);">Returns a JSON object with the generated document, repo metadata, and source file list. Optionally set <code>publishToGithub: true</code> with a <code>githubToken</code> to auto-commit the result.</div>
-    </div>
-    <div style="display:flex;gap:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);">
-      <div style="font-weight:700;color:var(--text);min-width:140px;">GitHub Actions</div>
-      <div style="color:var(--text-2);">Example step: <code>curl -X POST https://doccraft-ten.vercel.app/api/webhooks/ci -H "x-doccraft-secret: $SECRET" -d '{"repositoryUrl":"...", "docType":"release-notes"}'</code></div>
-    </div>
-  </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── AI REFINE ─── -->
-  <h2 id="ai-refine" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">✨ AI-Powered Refinement</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">Select any text in the editor and apply one-click AI actions to transform it:</p>
-  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.75rem;margin-bottom:2rem;font-size:0.85rem;">
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Simplify</div><p style="color:var(--text-2);font-size:0.78rem;">Rewrite in simpler language</p></div>
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Expand</div><p style="color:var(--text-2);font-size:0.78rem;">Add more detail and depth</p></div>
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Add Example</div><p style="color:var(--text-2);font-size:0.78rem;">Insert a practical example</p></div>
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Troubleshoot</div><p style="color:var(--text-2);font-size:0.78rem;">Add troubleshooting steps</p></div>
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Make Concise</div><p style="color:var(--text-2);font-size:0.78rem;">Remove fluff, keep substance</p></div>
-    <div style="text-align:center;padding:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);"><div style="font-weight:700;color:var(--text);margin-bottom:0.25rem;">Diagrams</div><p style="color:var(--text-2);font-size:0.78rem;">Generate Mermaid diagrams</p></div>
-  </div>
-
-  <hr style="border:none;border-top:1px solid var(--border);margin:3rem 0;">
-
-  <!-- ─── GITHUB PUBLISH ─── -->
-  <h2 id="github-publish" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--text);margin:2rem 0 1rem;">🐙 GitHub Publishing</h2>
-  <p style="font-size:0.9rem;color:var(--text-2);line-height:1.85;margin-bottom:1rem;">Publish your generated document directly to a GitHub repository. From the editor toolbar, click <strong>Publish</strong>, enter your GitHub repository URL and personal access token, then commit the document. DocCraft creates a clean commit with the generated Markdown.</p>
+  <h2 id="compliance" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Style checks</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>Check</strong> compares the document with the Microsoft Style Guide (<strong>MSTP</strong>) or the Google Developer Style Guide (<strong>Google</strong>). It runs once when the editor opens, and again when you click it. Each result has a severity, a suggestion and, where possible, a one-click fix.</p>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>More → Style Lint</strong> adds a readability score and looks for passive voice, long sentences, unexplained acronyms and similar problems.</p>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">These checks are a guide. They don't certify that a document meets any standard or regulation.</p>
+  <h2 id="compliance-rules" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Custom rules</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">Add your own rules under <strong>More → Custom Rules</strong>. They are saved in your browser and used the next time you run a check. See <a href="workflows.html#wf6" style="color:var(--indigo);">Add a custom rule</a>.</p>
+  <h2 id="version-diff" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Version comparison</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>More → Version Diff</strong> shows your current draft beside the original or a saved snapshot. Added lines are green, removed lines are red and changed lines are amber.</p>
+  <h2 id="visuals" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Diagrams and infographics</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>More → Diagram</strong> creates a flowchart, sequence or state diagram. <strong>Infographic</strong> creates a mind map, timeline, flowchart or pie chart. Both use Mermaid, a text format for diagrams, so the place you publish to must support Mermaid to show them.</p>
+  <h2 id="github-publish" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Publishing</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;"><strong>Publish</strong> sends the document to GitHub, Confluence or Notion, using an access token that you enter each time. You don't need a DocCraft account. See <a href="workflows.html#wf4" style="color:var(--indigo);">Publish to GitHub</a> and <a href="workflows.html#wf5" style="color:var(--indigo);">Publish to Confluence or Notion</a>.</p>
+  <h2 id="ci-webhooks" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;">Automation</h2>
+  <p style="color:var(--text-2);font-size:0.95rem;line-height:1.85;margin-bottom:1.25rem;">If you run your own copy of DocCraft, your build system can ask it to write a document whenever code changes. The public site doesn't offer this to visitors. See <a href="workflows.html#wf7" style="color:var(--indigo);">Automate with a webhook</a>.</p>
 
 </div>
 
@@ -257,7 +170,7 @@
       </ul>
     </div>
   </div>
-  <div class="footer-bottom"><span class="footer-copyright">© 2025 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
+  <div class="footer-bottom"><span class="footer-copyright">© 2026 DocCraft AI — Portfolio project by Sulagna Sasmal</span></div>
 </footer>
 
 <script src="assets/js/search.js"></script>
