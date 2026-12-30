@@ -48,7 +48,7 @@ All pages support dark and light themes via a toggle button (◐ / ☀) in the n
 
 ## Relationship to DocCraft AI
 
-This help center is the support documentation for [DocCraft AI](https://github.com/SulagnaSasmal/Doccraft). Its content was checked against the live app and its code on 29 December 2026. Sign-in, cloud save and team workspaces are switched off in the app, so they are not documented.
+This help center is the support documentation for [DocCraft AI](https://doccraft-ten.vercel.app/). Its content was checked against the live app and its code on 29 December 2026. Sign-in, cloud save and team workspaces are switched off in the app, so they are not documented.
 
 ## Future Enhancements
 
